@@ -1,0 +1,365 @@
+{
+  "tasks": [
+    {
+      "id": 1049,
+      "title": "Implement invoice PDF download link",
+      "description": "Generate short-lived signed URLs for invoice PDF downloads and ensure the link is available from the invoice details page.",
+      "status": "Completed",
+      "priority": "Medium",
+      "assignee": {
+        "id": 1,
+        "name": "Alex Rivera",
+        "email": "alex.rivera@example.com",
+        "avatar": "../assets/m1.jpg",
+        "avatar2": "../../assets/m1.jpg"
+      },
+      "dueDate": "2026-12-12",
+      "createdAt": "2026-12-01",
+      "updatedAt": "2026-12-10",
+      "project": "Q4 Product Launch",
+      "workstream": "Billing & Webhook Pipeline",
+      "tags": ["Billing", "PDF", "Backend"],
+      "subTasks": [
+        {
+          "id": 1,
+          "title": "Create invoice PDF endpoint",
+          "completed": true
+        },
+        {
+          "id": 2,
+          "title": "Generate signed download URL",
+          "completed": true
+        },
+        {
+          "id": 3,
+          "title": "Add download link to invoice details",
+          "completed": true
+        }
+      ]
+    },
+    {
+      "id": 1050,
+      "title": "Fix authentication redirect issue",
+      "description": "Fix the login redirect flow when users access a protected page before authentication.",
+      "status": "In Progress",
+      "priority": "High",
+      "assignee": {
+        "id": 2,
+        "name": "Sarah Chen",
+        "email": "sarah.chen@example.com",
+        "avatar": "../assets/f1.jpg",
+        "avatar2": "../../assets/f1.jpg"
+      },
+      "dueDate": "2026-12-25",
+      "createdAt": "2026-12-05",
+      "updatedAt": "2026-12-20",
+      "project": "Q4 Product Launch",
+      "workstream": "Authentication",
+      "tags": ["React", "Authentication", "Bug"]
+    },
+    {
+      "id": 1051,
+      "title": "Create dashboard analytics",
+      "description": "Build dashboard cards showing total, pending, completed and overdue tasks.",
+      "status": "In Progress",
+      "priority": "High",
+      "assignee": {
+        "id": 3,
+        "name": "Michael Brown",
+        "email": "michael.brown@example.com",
+        "avatar": "../assets/m2.jpg",
+        "avatar2": "../../assets/m2.jpg"
+      },
+      "dueDate": "2026-12-26",
+      "createdAt": "2026-12-07",
+      "updatedAt": "2026-12-21",
+      "project": "Task Management",
+      "workstream": "Dashboard",
+      "tags": ["Dashboard", "Analytics", "UI"]
+    },
+    {
+      "id": 1052,
+      "title": "Build responsive sidebar",
+      "description": "Create a responsive sidebar that works correctly on desktop, tablet and mobile screens.",
+      "status": "Completed",
+      "priority": "Medium",
+      "assignee": {
+        "id": 4,
+        "name": "Emily Davis",
+        "email": "emily.davis@example.com",
+        "avatar": "../assets/f2.jpg",
+        "avatar2": "../../assets/f2.jpg"
+      },
+      "dueDate": "2026-12-18",
+      "createdAt": "2026-12-08",
+      "updatedAt": "2026-12-17",
+      "project": "Task Management",
+      "workstream": "UI & Design",
+      "tags": ["Tailwind", "Responsive", "UI"]
+    },
+    {
+      "id": 1053,
+      "title": "Implement task search",
+      "description": "Allow users to search tasks by task ID and title.",
+      "status": "To Do",
+      "priority": "Medium",
+      "assignee": {
+        "id": 1,
+        "name": "Alex Rivera",
+        "email": "alex.rivera@example.com",
+        "avatar": "../assets/m1.jpg",
+        "avatar2": "../../assets/m1.jpg"
+      },
+      "dueDate": "2026-12-27",
+      "createdAt": "2026-12-10",
+      "updatedAt": "2026-12-10",
+      "project": "Task Management",
+      "workstream": "Task Management",
+      "tags": ["Search", "React"]
+    },
+    {
+      "id": 1054,
+      "title": "Add status and priority filters",
+      "description": "Add filtering controls for task status and priority.",
+      "status": "To Do",
+      "priority": "High",
+      "assignee": {
+        "id": 2,
+        "name": "Sarah Chen",
+        "email": "sarah.chen@example.com",
+        "avatar": "../assets/f1.jpg",
+        "avatar2": "../../assets/f1.jpg"
+      },
+      "dueDate": "2026-12-28",
+      "createdAt": "2026-12-11",
+      "updatedAt": "2026-12-11",
+      "project": "Task Management",
+      "workstream": "Task Management",
+      "tags": ["Filter", "React", "UX"]
+    },
+    {
+      "id": 1055,
+      "title": "Create task form validation",
+      "description": "Validate required fields and display useful validation messages when creating a task.",
+      "status": "In Progress",
+      "priority": "High",
+      "assignee": {
+        "id": 3,
+        "name": "Michael Brown",
+        "email": "michael.brown@example.com",
+        "avatar": "../assets/m2.jpg",
+        "avatar2": "../../assets/m2.jpg"
+      },
+      "dueDate": "2026-12-29",
+      "createdAt": "2026-12-12",
+      "updatedAt": "2026-12-20",
+      "project": "Task Management",
+      "workstream": "Forms",
+      "tags": ["Forms", "Validation", "React"]
+    },
+    {
+      "id": 1056,
+      "title": "Implement edit task functionality",
+      "description": "Allow users to edit title, description, status, priority, assignee and due date.",
+      "status": "To Do",
+      "priority": "High",
+      "assignee": {
+        "id": 4,
+        "name": "Emily Davis",
+        "email": "emily.davis@example.com",
+        "avatar": "../assets/f2.jpg",
+        "avatar2": "../../assets/f2.jpg"
+      },
+      "dueDate": "2026-12-30",
+      "createdAt": "2026-12-13",
+      "updatedAt": "2026-12-13",
+      "project": "Task Management",
+      "workstream": "Task Management",
+      "tags": ["CRUD", "Edit", "React"]
+    },
+    {
+      "id": 1057,
+      "title": "Implement delete task confirmation",
+      "description": "Add a confirmation modal before permanently deleting a task.",
+      "status": "To Do",
+      "priority": "Medium",
+      "assignee": {
+        "id": 1,
+        "name": "Alex Rivera",
+        "email": "alex.rivera@example.com",
+        "avatar": "../assets/m1.jpg",
+        "avatar2": "../../assets/m1.jpg"
+      },
+      "dueDate": "2026-12-31",
+      "createdAt": "2026-12-14",
+      "updatedAt": "2026-12-14",
+      "project": "Task Management",
+      "workstream": "Task Management",
+      "tags": ["CRUD", "Modal", "Delete"]
+    },
+    {
+      "id": 1058,
+      "title": "Add localStorage persistence",
+      "description": "Persist task data in localStorage so that tasks remain available after refreshing the browser.",
+      "status": "To Do",
+      "priority": "High",
+      "assignee": {
+        "id": 2,
+        "name": "Sarah Chen",
+        "email": "sarah.chen@example.com",
+        "avatar": "../assets/f1.jpg"
+      },
+      "dueDate": "2027-01-02",
+      "createdAt": "2026-12-15",
+      "updatedAt": "2026-12-15",
+      "project": "Task Management",
+      "workstream": "Data Persistence",
+      "tags": ["localStorage", "Persistence", "React"]
+    },
+    {
+      "id": 1059,
+      "title": "Build task details page",
+      "description": "Create a detailed task page using a dynamic React Router route.",
+      "status": "Completed",
+      "priority": "Medium",
+      "assignee": {
+        "id": 3,
+        "name": "Michael Brown",
+        "email": "michael.brown@example.com",
+        "avatar": "../assets/m2.jpg",
+        "avatar2": "../../assets/m2.jpg"
+      },
+      "dueDate": "2026-12-22",
+      "createdAt": "2026-12-14",
+      "updatedAt": "2026-12-21",
+      "project": "Task Management",
+      "workstream": "Routing",
+      "tags": ["React Router", "Dynamic Route", "Details"]
+    },
+    {
+      "id": 1060,
+      "title": "Add task sorting",
+      "description": "Allow users to sort tasks by due date and priority.",
+      "status": "To Do",
+      "priority": "Low",
+      "assignee": {
+        "id": 4,
+        "name": "Emily Davis",
+        "email": "emily.davis@example.com",
+        "avatar": "../assets/f2.jpg",
+        "avatar2": "../../assets/f2.jpg"
+      },
+      "dueDate": "2027-01-04",
+      "createdAt": "2026-12-16",
+      "updatedAt": "2026-12-16",
+      "project": "Task Management",
+      "workstream": "Task Management",
+      "tags": ["Sort", "UX", "React"]
+    },
+    {
+      "id": 1061,
+      "title": "Create 404 page",
+      "description": "Create a friendly not-found page with navigation back to the dashboard.",
+      "status": "Completed",
+      "priority": "Low",
+      "assignee": {
+        "id": 1,
+        "name": "Alex Rivera",
+        "email": "alex.rivera@example.com",
+        "avatar": "../assets/m1.jpg",
+        "avatar2": "../../assets/m1.jpg"
+      },
+      "dueDate": "2026-12-19",
+      "createdAt": "2026-12-16",
+      "updatedAt": "2026-12-18",
+      "project": "Task Management",
+      "workstream": "Routing",
+      "tags": ["404", "React Router"]
+    },
+    {
+      "id": 1062,
+      "title": "Lazy load settings page",
+      "description": "Use React.lazy and Suspense to lazy load the settings page.",
+      "status": "To Do",
+      "priority": "Low",
+      "assignee": {
+        "id": 2,
+        "name": "Sarah Chen",
+        "email": "sarah.chen@example.com",
+        "avatar": "../assets/f1.jpg",
+        "avatar2": "../../assets/f1.jpg"
+      },
+      "dueDate": "2027-01-05",
+      "createdAt": "2026-12-17",
+      "updatedAt": "2026-12-17",
+      "project": "Task Management",
+      "workstream": "Performance",
+      "tags": ["Lazy Loading", "Suspense", "React"]
+    },
+    {
+      "id": 1063,
+      "title": "Create mobile responsive design",
+      "description": "Optimize all screens for mobile and tablet devices using Tailwind CSS responsive utilities.",
+      "status": "In Progress",
+      "priority": "Medium",
+      "assignee": {
+        "id": 3,
+        "name": "Michael Brown",
+        "email": "michael.brown@example.com",
+        "avatar": "../assets/m2.jpg",
+        "avatar2": "../../assets/m2.jpg"
+      },
+      "dueDate": "2027-01-06",
+      "createdAt": "2026-12-18",
+      "updatedAt": "2026-12-22",
+      "project": "Task Management",
+      "workstream": "UI & Design",
+      "tags": ["Tailwind", "Responsive", "Mobile"]
+    }
+  ],
+
+  "statuses": ["To Do", "In Progress", "Completed"],
+
+  "priorities": ["Low", "Medium", "High"],
+
+  "assignees": [
+    {
+      "id": 1,
+      "name": "Alex Rivera",
+      "email": "alex.rivera@example.com",
+      "avatar": "./assets/m1.jpg"
+    },
+    {
+      "id": 2,
+      "name": "Sarah Chen",
+      "email": "sarah.chen@example.com",
+      "avatar": "../assets/f1.jpg"
+    },
+    {
+      "id": 3,
+      "name": "Michael Brown",
+      "email": "michael.brown@example.com",
+      "avatar": "../assets/m2.jpg"
+    },
+    {
+      "id": 4,
+      "name": "Emily Davis",
+      "email": "emily.davis@example.com",
+      "avatar": "../assets/f2.jpg"
+    }
+  ],
+
+  "projects": ["Q4 Product Launch", "Task Management"],
+
+  "workstreams": [
+    "Billing & Webhook Pipeline",
+    "Authentication",
+    "Dashboard",
+    "UI & Design",
+    "Task Management",
+    "Forms",
+    "Data Persistence",
+    "Routing",
+    "Performance"
+  ]
+}

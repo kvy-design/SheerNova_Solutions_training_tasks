@@ -1,0 +1,20 @@
+@import 'tailwindcss';
+@custom-variant dark (&:where(.dark, .dark *));
+
+.filter-select {
+  padding: 2px;
+  margin: 2px;
+  border: black;
+  border-radius: 5px;
+}
+
+::highlight(search) {
+  background-color: yellow;
+  color: black;
+}
+
+.dark,
+.dark body,
+body:has(.dark) {
+  background-color: #0f172a; /* slate-900 */
+}
