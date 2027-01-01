@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #ff2300;
+  --color-secondary: #00b894;
+
+  --font-heading: "Arial", sans-serif;
+
+  --spacing-18: 4.5rem;
+}

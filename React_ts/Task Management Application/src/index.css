@@ -16,5 +16,5 @@
 .dark,
 .dark body,
 body:has(.dark) {
-  background-color: #0f172a; /* slate-900 */
+  background-color: #0f172a; 
 }
